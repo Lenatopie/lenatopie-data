@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "r1",
+    "name": "Audrey",
+    "role": "Adoptante de Pablo",
+    "text": "Je me suis sentie écoutée et aidée ! Ils prennent très au sérieux la prise en charge de l’animal, son bien-être, ils sont attentifs au moindre souci, ce que j’ai beaucoup apprécié (surtout avec tous les petits soucis de Pablo), ils ont été au top !!"
+  },
+  {
+    "id": "r2",
+    "name": "Axel",
+    "role": "Adoptant de Lily",
+    "text": "Depuis quelques jours, je suis officiellement le nouveau propriétaire d’un petit chaton hyper mignon, donc je tenais à vous remercier pour m’avoir permis d’adopter Lily. Votre organisation est top, de la découverte de l’asso jusqu’à la signature du contrat d’adoption tout s’est bien passé. J’ai obtenu toutes les infos nécessaires pour que tout se passe bien et vous étiez toujours disponible pour me renseigner si besoin, ce qui était vraiment rassurant. Deux choses que je trouve génial également avec votre association : la période d’essai, qui permet de s’assurer que notre nouveau locataire s’adapte parfaitement à son nouveau lieu de vie avant l’adoption à proprement parler ; et la prise en charge des premiers rdv vétérinaires (rappel de vaccin et stérilisation). Donc voilà, je suis très content d’être tombé sur votre stand à Botanic il y a 2 mois."
+  }
+]
