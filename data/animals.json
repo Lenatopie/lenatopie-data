@@ -141,15 +141,5 @@
     "desc": "",
     "photo": "images/animaux/b7-minette.jpg",
     "pos": "50% 50%"
-  },
-  {
-    "id": "xmy8vs506ovqg",
-    "name": "Test",
-    "species": "Chat",
-    "sex": "Femelle",
-    "age": "1 ans",
-    "status": "Disponible",
-    "desc": "",
-    "photo": "images/animaux/xmy8vs506ovqg-test-my8vs55k.jpg"
   }
 ]
